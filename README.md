@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm [Your Name] :wave:
+# Hi, I'm Muhammad Hamza Bashir :wave:
 
 ### Backend & Full-Stack Engineer · eCommerce Systems Specialist · Integration Architect
 
